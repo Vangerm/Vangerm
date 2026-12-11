@@ -14,9 +14,11 @@
 
 | Репозиторий | О чём |
 |---|---|
-| **[ns-payments](https://github.com/Vangerm/ns-payments)** | Платёжный вебхук-сервис: сверка платежа у провайдера (телу запроса не доверяю), идемпотентность на уровне БД, фискализация не блокирует зачисление, событие в NATS. 23 теста без сети, CI с `alembic check`, MIT. |
+| **[ns-payments](https://github.com/Vangerm/ns-payments)** | Платёжный вебхук-сервис: сверка платежа у провайдера (телу запроса не доверяю), идемпотентность на уровне БД, фискализация не блокирует зачисление, событие в NATS. 28 тестов без сети, мутационное тестирование, CI с `alembic check`, MIT. |
+| **[ns-worker](https://github.com/Vangerm/ns-worker)** | Воркер фоновых задач: NATS JetStream, повтор с экспоненциальной задержкой и dead letter, планировщик с изоляцией ошибок, параллельный опрос площадок с лимитом конкуренции. 30 тестов без NATS. |
+| **[ns-keys](https://github.com/Vangerm/ns-keys)** | Слой данных подписок и ключей: модели SQLAlchemy 2, репозитории, жизненный цикл (продление от `max(now, expires_at)`, истечение одним UPDATE, ротация), миграции Alembic. 15 тестов, CI проверяет миграции на PostgreSQL. |
 | **[aiogram_bot_template](https://github.com/Vangerm/aiogram_bot_template)** | Каркас Telegram-бота: aiogram 3 + aiogram-dialog, i18n, NATS publisher/consumer, docker-compose с NATS и UI. |
-| **[CBS_NEWS_BOT](https://github.com/Vangerm/CBS_NEWS_BOT)** | Сбор новостей VK → публикация в Telegram: JetStream, дедупликация, отложенная публикация. |
+| **[CBS_NEWS_BOT](https://github.com/Vangerm/CBS_NEWS_BOT)** | Сбор новостей VK → публикация в Telegram: JetStream, отложенная публикация, обработка медиа-групп. |
 
 ## Стек
 
